@@ -1,6 +1,6 @@
 # Hutomo.OS
 
-Hutomo.OS beta build coming soon! (New UI 😮)
+Luna XP UI Is Now Live!! (New UI 😮)
 <img width="1919" height="1038" alt="image" src="https://github.com/user-attachments/assets/38a6abf8-738d-42f8-ae37-17ebe4c4dac9" />
 
 Canceled
